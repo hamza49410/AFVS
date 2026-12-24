@@ -1,0 +1,1 @@
+"""Detect printed/screen spoofing."""
