@@ -25,3 +25,8 @@ red_team/results/*
 !red_team/results/.gitkeep
 reports/*
 !reports/.gitkeep
+
+# Local sync scripts
+git_watcher.py
+pause_sync.bat
+resume_sync.bat
